@@ -1,0 +1,13 @@
+pandas
+numpy
+selenium
+webdriver-manager
+nltk
+scikit-learn
+streamlit
+matplotlib
+seaborn
+wordcloud
+notebook
+ipykernel
+Pillow
